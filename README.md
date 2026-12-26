@@ -24,7 +24,7 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ptsfdtz/ptsfdtz/output/github-contribution-grid-snake.svg">
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ptsfdtz/ptsfdtz/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
-</div>
+
 <!-- Preserve the Stats + Commits (UTC +0.00) cards from the original layout. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ptsfdtz/ptsfdtz/summary-cards/profile-summary-card-output/blueberry/3-stats.svg">
